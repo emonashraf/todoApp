@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Document</title>
+
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body class="">
+
+	<div class="container mt-5">
+		<div class="row gy-4 justify-content-center">
+			<div class="col-xl-8">
+				<div class="card">
+					<div class="card-body">
+						<form class="form" id="todoForm">
+							<div class="d-flex gap-3">
+								<input type="text" class="form-control" name="title" placeholder="Enter todo title">
+								<button type="submit" class="btn btn-sm btn-primary flex-shrink-0">Add New</button>
+							</div>
+						</form>
+					</div>
+				</div>
+			</div>
+
+			<div class="col-xl-8">
+				<div class="card">
+
+					<div class="card-body">
+						<h4 class="card-title">TO-DO List</h4>
+						<ul class="list-group" id="todoList"></ul>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<script src="app.js"></script>
+</body>
+
+</html>
